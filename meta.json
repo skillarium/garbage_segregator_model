@@ -1,0 +1,19 @@
+{
+  "num": 3,
+  "title": "Garbage Segregator Model",
+  "concept": "Image classification for environment",
+  "summary": "Sort waste into organic vs inorganic using simple image clues.",
+  "kind": "vision_class",
+  "labels": [
+    "organic",
+    "inorganic"
+  ],
+  "demo_map": {
+    "organic": "GREEN BIN (organic)",
+    "inorganic": "BLUE BIN (inorganic)"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
